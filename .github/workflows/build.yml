@@ -13,11 +13,11 @@ jobs:
       matrix:
         config:
         - name: iOS
-          os: macos-latest
+          os: macos-15-intel
           target: iOS
 
         - name: macOS
-          os: macos-latest
+          os: macos-15-intel
 
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
